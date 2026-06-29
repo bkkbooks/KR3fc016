@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/275
+seq: 275
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:f961770f8ed51187932dd06b6625d3d117504b4b3677d8155bdb7be714f3fb27

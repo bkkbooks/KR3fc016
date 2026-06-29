@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/314
+seq: 314
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 徽徑五十六步術曰立天元一為古徑丨自之三因為四段古積就以七百乘之為二千八百段古積又列古徑加七步為密率徑自之又二十二乘之為二十八段密率就以一百乘之為二千八百段密積也又列密徑加七步為徽徑丨自之又以一百五十七乘之為二百段徽術就以十四乘三位之亦為二千八百段徽積也併之寄位列積五千六百七十一步通分內子以五十六乘之與寄位相消得開平方開之得古徑加差七方數式得密徑又加七得徽徑也今有圓田一段周為實平方開之得數加入圓積共得一百一十四步問周徑各幾何答曰周三十六步徑一十二步
+  hash: sha256:be4f8279dd4c06629697f4866f9203e270a3418046263168b2d67163e7ce97fa
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:bd43afe45eeff3270310f035257ca166ba6dd9cdfeefeed96a12afa36a797cf4

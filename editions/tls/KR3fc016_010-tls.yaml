@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/10
+seq: 10
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二門有中統至元時市廛日用及市舶司之稅價尤足以資元初交易之攷證焉大清道光十九年已亥九月揚州予吿大學士太子太保在籍食俸阮元序
+  hash: sha256:e7e4a8d93ecec1c0109ae28319a2a487302965c175d484e158a45890f3a18d49
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:19630c92c70032a6c85f8b32228d9674e2e5ecec6d5cf31bee64ce9f67c1405f

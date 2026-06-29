@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/40
+seq: 40
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 左上倍左中三因左下案三左字據術皆當為右字田畝形段弟十四問梭田形圖案圖內中濶線據形當為從線原圖誤作橫線之分齊同弟一問小字雙行注乃開算之戶也案訛當從片作牖之分齊同弟五問減多益小案前注云益少據此小當作少
+  hash: sha256:2cd9c77bd163e1d5b3e69ad20319ba02f86fa554d950de5181dbb71abb2034ee
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:fb87777c4fa51e753ab2a70d1fdbcd190b8535209b4cd404d4c406477e0ab812

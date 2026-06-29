@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/142
+seq: 142
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 松庭朱世傑編撰田畝形段門十六問今有方田一段自方九十六步問為田幾何答曰三十八畝四分術曰列九十六步自乘得九千二百一十六步為田積也以畝法二百四十步除之合問今有直田一段長四十九步闊二十四步問為田幾何答曰四畝九分術曰列長四十九步以闊二十四步乘之得一千一百七十六步為田積也以畝法二百四十步除之合問今有勾股田一段勾三十六步即闊股六十二步即長問為田幾何答曰四畝六分五厘術曰列股六十二步以勾三十六步乘之折半得一千一百一十六步為田積也以畝法而一合問
+  hash: sha256:075caa71fbdad3e49886c862eedda2b40887ef499dd96b615d86ec5c1ba450ae
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:b2f915f0c1209fabe8cbb4606b92dee0d8e1475e6b16a9568986fba016332bde

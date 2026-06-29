@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/16
+seq: 16
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 莫過乎此是書一出允為算法之標準四方之學者歸焉將見拔茅連菰以備淸朝之選云大德已亥七月既望惟揚學算趙城亢鎮序
+  hash: sha256:a4cb2d197ed738fd96667387f75ce1f29cc970d56866bc10264a5b5cb53779d6
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:e3b2c86ee6ca76b5cc70290feb3290e4790f20571e5cf21fee28d4a7b658a4dd

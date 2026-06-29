@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/36
+seq: 36
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 同名相乘爲正異名相乘爲負平除長爲小長長除平爲小平小長平相併曰小和小長平相減餘小較小長平相乘得一步爲小積明開方法置積爲實及方廉隅同加異減開之新編筭學啓𫎇總括終
+  hash: sha256:8f1315f2474f84aac31d218c6064354b3ae35d94f62b1de1cd32195d89c1bfb5
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:376c52c136e57343ad5b604b26a21db9285b925f8d94f042a217b4d677172356

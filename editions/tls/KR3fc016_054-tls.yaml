@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/54
+seq: 54
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 位乃以分母一千一百四十四通多于一平得一千一百四十四平以減上位餘一百九長內減一百二十二平開方釋鎖弟十六術夾注別得八長內減八平餘八較案此與弟十五術同以上文夾注長七十二箇平二十四箇和四十八箇卽四十八平四十八長也較六十四箇卽六十四長內減六十四平也四數相并得八平一百八十四長之共數于上位乃以分母九十六通不及二長得一百九十二長以上位減之餘八長內減八平亦卽謂之八較
+  hash: sha256:4d7dc4680488005fde0dcc86f94674dc68788ca44e1e73c8803bae6b4097a295
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:285b2a7bd0f0f513fd96a4b3eff9c4f928d6258ae6888550eed54785981046ed

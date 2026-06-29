@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/70
+seq: 70
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 計三卷共二十門凡二百五十九問上卷八門一百一十三問縱橫因法門八問身外加法門十一問留頭乘法門二十問身外減法門十一問九歸除法門二十九問異乘同除門八問庫務解稅門十一問折變互差門十五問中卷七門七十一問田畝形段門十六問倉囤積粟門九問𩀱據互換門六問求差分和門九問差分均配門十問商功修築門十三問貴賤反率門八問下卷五門七十五問之分齊同門九問堆積還源門十四問盈不足術門九問方程正負門九問開方釋鎖門三十四問新編算學啓𫎇目録終
+  hash: sha256:a5adc7bca6454ed6ccc8ee6fcb9e3f07be04d27bad2a58d1a94fd98ac9829c28
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:e2f6b00504b5b1295060f2fd513482af2ba41dce773e5c24206d84fadab2945e

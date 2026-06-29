@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/28
+seq: 28
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 萬淨十萬淨萬淨千淨百淨十淨一淨求諸率類兩求銖二十四乘銖求兩十十四除斤求兩身外加六兩求斤身外減六稱求斤身外加五斤求稱身外減五據物賣錢而用乘據錢買物而用除斛㪷起率量起於圭六粒之粟十圭謂之一撮十撮謂之一抄十抄謂之一勺十勺謂之一合十合謂之一千
+  hash: sha256:e03f323bfd67df983ee1bf5e7bbea7dbc03ddd0ded0e6ebce8952652faabf4d2
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:dba87cde89b17680182c8a2253d7b578a068fd2eb7fd373b2d2b0b2537564547

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/328
+seq: 328
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 積以三千六百乘之為三千六百段平方積又列立方面減三尺為徽圓徑也也丨自之又周一百五十七乘之為二百段積以十八乘之為三千六百又列古圓周即立方面自之段徽圓積為十二段積以三百乘之為三千六百段古圓積又列立方面再自乘為一段積以三千六百乘之為三千六百段立方積寄左列五位併之得積通分內子以十八乘之與立方開之寄左相消得開方式得立方面古圓周等數也加四尺得立圓徑三之為平方面又列立方面減三尺即徽圓徑也合問新編算學啓𫎇卷終
+  hash: sha256:9e58d345b02d77d1bc570cf4c97dfef22730ecf50b1556824dda8ed134b37db7
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:eeedc024acfd8374bb78714d786e4fa49287c4c8e088922168dffac7ac6fc3df

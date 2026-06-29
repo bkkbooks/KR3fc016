@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/34
+seq: 34
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 明正負術其同名相減則異名相加正無人負之負無人正之其異名相減則同名相加正無人正之負無人負之按九章註云兩筭得失相返要令正負以名之正筭赤負筭黑不則以邪正爲異其無人者爲無對也無所得減則使消奪者居位也人作入非明乘除段長平相併曰和長平相減曰較長平相乘曰積自相乘之曰羃
+  hash: sha256:df2d98d931fd4cd93bcefb87d15fea03d3bb034e08bbd8a627348fecc47b1000
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:16216463499011eef5d6d66e8d924917f10b31e25c82ce2a336745818476e3c6

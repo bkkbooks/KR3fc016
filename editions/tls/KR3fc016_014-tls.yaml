@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/14
+seq: 14
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 則計租庸調何術可憑步數畸殘若爲銷豁米穀正耗何由剖析是猶捨重句而欲測海去寸木而欲量天多見其不知量也燕山松庭朱君篤學九章旁通諸術於寥寥絕響之餘出意編𢰅筭書三卷分十十門立二百五十九問細草備辭置圖折體訓爲筭學啓𫎇其於會計租庸田疇經界盈朏𨼆互正負方程開方之𩔖已足以貫通古今發明後學卷末一門立天元一筭包羅筞數靡有子遺明天地之變通演隂陽之消長能竆未明之明克盡不解之解索數𨼆微
+  hash: sha256:a3f35b7cb2945861ca3f87b6a9a1142d38d0ba5cd107a1d6c7a07b0071b7c1d9
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:9ab59358da3aee76867947f429662a5b6211b3fdb0a86f11579f42cc6ad67b96

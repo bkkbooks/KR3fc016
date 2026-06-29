@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/302
+seq: 302
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 段方積寄左又列圓徑自之三因亦爲四段圓積內減寄左再寄列𤱈通步內子四之與再寄相消得開方式丨平方開之得圓徑內減倍之云數餘卽池方合問今有方田內有圓池占之外餘地二𤱈六步只云四角徑各長九步九分問池徑田方各幾何答曰池徑一十八步田方二十七步術曰立天元一爲池徑丨加入倍之云數爲方斜就分五之爲七段方田自之爲四十九段方積就分四之爲一百九十六段方積也丨寄左又列圓徑自之三因爲四段圓積就以四十九乘之亦爲一百九十六段圓積以減寄左再寄列𤱈通步內子以一百九十六乘之與再寄相消得開方數式平方開之得池徑加入倍之角徑
+  hash: sha256:337342ed7b0df2d2c5d1dec35792e30f82b2c14f43ad1c6151a305e9acfd19d7
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:cd0dfc63c361698061e8dc11b9d5e893795dec76013abaa94be0cfbdddb84fa7

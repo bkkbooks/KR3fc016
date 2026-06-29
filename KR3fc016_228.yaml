@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/228
+seq: 228
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 不盡二十四萬一千二百八十以石稱斤兩銖法除之得五石一稱一十三斤五兩八銖即貴數合問今有錢三十八貫四百文買木香一石二鈞一十四斤一十四兩八銖欲其貴賤兩率問各幾何答曰其二鈞一斤四兩兩價一十三文其一石一十三斤一十兩八銖兩價一十二文
+  hash: sha256:db08185b015b7bc7cd9bcff95c51e9f92a5adb415d57c431ca2825b5d97f9d71
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:1fabb5bad6229127b561a43051f81a3f43b6d4167f0b0472cc2d02d0f9864eeb

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/308
+seq: 308
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 餘一千二百六十八步又云小方羃內減大方面餘七百四十八步問大小方面各幾何答曰大方面三十六步小方面二十八步術曰立天元一為小方面丨自乘內減又云數為大方面丨自之為大方羃寄左又列小方面丨加入先云數丨亦為大方羃與寄左相消三乘方翻法開之得開方式得小方面加入先云數共得一千二百九十六為實一為廉平方開之得大方面合問今有直積二千六十五步只云較乘和得二千二百五十六步問長平各幾何答曰平三十五步長五十九步術曰立天元一為平丨自之為平羃式
+  hash: sha256:325701f3e9e81f2f1e4b295d2d808c5beb7f8c5c3d33c7c2a45a8b93ab8e00cc
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:d135a70c54729fc47fc19b9561427695ef45abea405ef8cd08f8b445aaeaab9a

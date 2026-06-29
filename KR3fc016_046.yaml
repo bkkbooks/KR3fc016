@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/46
+seq: 46
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 以減當作內減直積式案中層十七天元當為負誤作正開方釋鎖弟二十四問又加差羃得式案下層天元羃四當為正誤作負開方釋鎖弟二十五問又列較步減中方面案較為天元無步數也又中方面非減數據術步當作以求差分和弟四問補交換一隻而稱之案
+  hash: sha256:93afab45fafc4d6ce4025a84cce021c092aa9f269558b524aba526fbd6b534c6
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:3c311c681e4551ac5053e531d206cbeb441f5e1221746c54d5e5655b9f0d4c92

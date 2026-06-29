@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/20
+seq: 20
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 四七二十八五七三十五六七四十二七七四十九一八如八二八一十六三八二十四四八三十二五八四十六八四十八七八五十六八八六十四一九如九二九一十八三九二十七四九三十六五九四十五六九五十四七九六十三八九七十二九九八十一九歸除法按古法多用商除爲初學者難入則後人以此法代之卽非正術也一歸如一進見一進成十二一添作五逢二進成十三一三十一三二六十二
+  hash: sha256:c0cef12d459972b6f01233389100c18e3e60dfa43db0047971add2a7035b2d9d
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:0bb1081aa53e0baaffed51a90fbc945fc37683bca1ccf118b23bef5e09391827

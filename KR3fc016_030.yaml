@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/30
+seq: 30
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 十升謂之一㪷十㪷謂之一斛斤稱起率衡起於黍形大如粟十黍謂之一絫十絫謂之一銖六銖謂之一分四分謂之一兩十六兩謂一斤十五斤謂一稱三十斤謂一鈞四鈞謂之一碩重一百二十斤端匹起率度起於忽蠶吐之絲十忽謂之一絲十絲謂之一毫十毫謂之一厘
+  hash: sha256:623417258409ea0fe2ac07dc5c0fbceeeea656ef50f75d165d07861940904785
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:4851fea50a9126b7d8808b0b586a7925b3906d096d08aea3c43b01cd655ef276

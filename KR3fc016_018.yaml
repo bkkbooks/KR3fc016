@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/18
+seq: 18
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 釋九數法一一如一一二如二二二如四一三如三二三如六三三如九一四如四二四如八三四一十二四四一十六一五如五二五一十三五一十五四五二十五五二十五一六如六二六一十二三六一十八四六二十四五六三十六六三十六一七如七二七一十四三七二十一
+  hash: sha256:21bcb53d1e7a0da041fe90075bb2a229e781ec566f2ab2673dccd887a9580bc7
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:166322c65e3228b4ab85c95768d3ec1304fc00e1a64a4c6a031363062974ae5e

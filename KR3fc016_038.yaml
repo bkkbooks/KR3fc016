@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/38
+seq: 38
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 金序守全南道全州府尹案明史列傳二百八朝鮮傳王京為朝鮮八道之中東阻鳥嶺忠州西則南原全州道相通又嘉靖八年八月陪臣柳溥上言國祖李旦係本國全州人據此則全當是全字趙序續𢰅重羌案羌當作差重差見九章序趙城亢鎮案亢當作元玉鑑祖序趙元鎮已與之版而行矣元鎮者博雅之十也九歸除法歌括四一二十一案二十一據數當為二十二九歸除法弟二十七問易䐉幾何案集韻䐉側吏側持二切訓肥邈與問不協據上文當作腦折𣀵互差弟十三問小字雙行注石下倍之案上文右上得二千此則石下當作右下折𣀵互差弟十五問
+  hash: sha256:af6fcdc63e80134477d6ee899ad54d72f017b8a3790b5abd422be542debab296
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:9451ac24f1b5f97cc23e2decb603a9a97ccc45c6ce7d7db43f2855109dca6458

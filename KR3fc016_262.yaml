@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc016/tls/v1/juan/262
+seq: 262
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 八尺七寸半竹長一丈四尺乃竹却過松五尺二寸半故曰有餘合問今有鵝鴨九十九隻直錢九百三文只云鵝九隻直錢一百二十三文鴨六隻直錢四十六文問二色及各價幾何答曰鵝二十四隻直錢三百二十八文鴨七十五隻直錢五百七十五文術曰令鵝二十七隻鴨七十二隻有餘錢一十八文若令鵝二十一隻鴨七十八
+  hash: sha256:f2fbf90a7b60a859f7ae72923727475e2a97bbf62265f3cbb609d0e596fdfe2c
+metadata:
+  title: 算學啟蒙
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc016.xml
+hash: sha256:9717d0e7cdc36dab12739f3f5224683871baadfcd2e11df26bb69b0111ea9ff5
