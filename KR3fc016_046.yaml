@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 以減當作內減直積式案中層十七天元當為負誤作正開方釋鎖弟二十四問又加差羃得式案下層天元羃四當為正誤作負開方釋鎖弟二十五問又列較步減中方面案較為天元無步數也又中方面非減數據術步當作以求差分和弟四問補交換一隻而稱之案
-  hash: sha256:93afab45fafc4d6ce4025a84cce021c092aa9f269558b524aba526fbd6b534c6
+  text: 以減當作內減直積式案中層十七天元當爲負誤作正開方釋鎖弟二十四問又加差羃得式案下層天元羃四當爲正誤作負開方釋鎖弟二十五問又列較步減中方面案較爲天元無步數也又中方面非減數據術步當作以求差分和弟四問補交換一隻而秤之案
+  hash: sha256:f1add888a53f6d95180cc5bfc1803063992bc96c0db1f5a4f79c04a8b3c97ef5
 metadata:
   title: 算學啟蒙
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc016.xml
-hash: sha256:3c311c681e4551ac5053e531d206cbeb441f5e1221746c54d5e5655b9f0d4c92
+hash: sha256:151f9fa35ca817940c4bd0ef684d9a6716c0a900c1e032d5aff43bfd5210d1b0
