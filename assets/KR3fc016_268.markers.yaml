@@ -9,6 +9,7 @@ markers:
   - {type: line-break, offset: 16, content: '', id: KX_2_dup124, _xml_error: duplicate-id, _xml_original_id: KX_2}
   - {type: 'tls:seg', offset: 32, content: '', id: KR3fc016_tls_001-p125.s3}
   - {type: line-break, offset: 32, content: '', id: KX_3_dup125, _xml_error: duplicate-id, _xml_original_id: KX_3}
+  - {type: substitution, offset: 39, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19475}}
   - {type: 'tls:seg', offset: 48, content: '', id: KR3fc016_tls_001-p125.s4}
   - {type: line-break, offset: 48, content: '', id: KX_4_dup125, _xml_error: duplicate-id, _xml_original_id: KX_4}
   - {type: 'tls:seg', offset: 64, content: '', id: KR3fc016_tls_001-p125.s5}
@@ -47,6 +48,7 @@ markers:
   - {type: 'tls:seg', offset: 185, content: '', id: KR3fc016_tls_001-p125.s17.3}
   - {type: 'tls:seg', offset: 195, content: '', id: KR3fc016_tls_001-p125.s18.1}
   - {type: line-break, offset: 195, content: '', id: KX_18_dup117, _xml_error: duplicate-id, _xml_original_id: KX_18}
+  - {type: substitution, offset: 196, original: 筭, replacement: 算, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20121}}
   - {type: 'tls:seg-start', offset: 197, content: '', id: KR3fc016_tls_001-p125.s18.2, seg_type: comm, member_ids: [KR3fc016_tls_001-p125.s18.2]}
   - {type: 'tls:seg', offset: 197, content: '', id: KR3fc016_tls_001-p125.s18.2}
   - {type: punctuation, offset: 199, content: ○, id: KR3fc016_tls_268-bkkpn3}
@@ -59,4 +61,4 @@ markers:
   - {type: 'tls:seg', offset: 245, content: '', id: KR3fc016_tls_001-p125.s21}
   - {type: line-break, offset: 245, content: '', id: KX_21_dup120, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:27aed082f4d8385d4d607cf2ced8fe03093d646082050e1d7d4c73f4d84181bb
+hash: sha256:0a87b1d7b9e5b064eccda79b158ca7c36e157a8be29b6d92bb4198c282fcc7c7

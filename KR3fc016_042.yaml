@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 開方釋鎖弟八問開方式案上層實二千五十二當爲負誤作正開方釋鎖弟十問開方式案上層實一千一百七十六當爲負誤作正開方釋鎖弟十一問別列和以減云數案云數非本數據術以減當作內減開方釋鎖弟十四問
-  hash: sha256:537241444e5910b38c80381cb292281b85ff3c05cf3a008f518bf61a59422b11
+  text: 開方釋鎖弟八問開方式案上層實二千五十二當為負誤作正開方釋鎖弟十問開方式案上層實一千一百七十六當為負誤作正開方釋鎖弟十一問別列和以減云數案云數非本數據術以減當作內減開方釋鎖弟十四問
+  hash: sha256:3d78675ea82056d2c7ab1c4ec5c9cd551bc6c61c6f2f586a5856221aa4de5fbc
 metadata:
   title: 算學啟蒙
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc016.xml
-hash: sha256:25c6f7d15458f7c42e29a9b8da3b45a120ae225fa75dcb8db9001a97e707c298
+hash: sha256:84c5811cc8696bb380e5cb42b77ce62db34f8467932f9e7ef57c5b04cd2285bf

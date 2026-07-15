@@ -5,10 +5,13 @@ markers:
   body:
   - {type: 'tls:seg', offset: 0, content: '', id: KR3fc016_tls_001-p106.s12}
   - {type: line-break, offset: 0, content: '', id: KX_12_dup104, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: substitution, offset: 14, original: 秤, replacement: 稱, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20184}}
   - {type: 'tls:seg', offset: 16, content: '', id: KR3fc016_tls_001-p106.s13}
   - {type: line-break, offset: 16, content: '', id: KX_13_dup103, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: substitution, offset: 25, original: 秤, replacement: 稱, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20184}}
   - {type: 'tls:seg', offset: 32, content: '', id: KR3fc016_tls_001-p106.s14}
   - {type: line-break, offset: 32, content: '', id: KX_14_dup103, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: substitution, offset: 34, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19475}}
   - {type: 'tls:seg', offset: 39, content: '', id: KR3fc016_tls_001-p106.s15}
   - {type: line-break, offset: 39, content: '', id: KX_15_dup103, _xml_error: duplicate-id, _xml_original_id: KX_15}
   - {type: 'tls:seg', offset: 57, content: '', id: KR3fc016_tls_001-p106.s16}
@@ -30,4 +33,4 @@ markers:
   - {type: line-break, offset: 103, content: '', id: KX_21_dup102, _xml_error: duplicate-id, _xml_original_id: KX_21}
   - {type: line-break, offset: 106, content: '', id: KR3fc016_tls_228-bkklb2}
   back: []
-hash: sha256:f18dc48bbdc01344ed63d945f23e81224d077e8bf27276ffcfef14d121c773dc
+hash: sha256:b7c9a717c311ace794411649c438bb78040941a03334d237367473b2bc6e40a0
